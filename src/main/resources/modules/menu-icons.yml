@@ -1,0 +1,31 @@
+# Dynamic PyroFarming menu icon replacements
+menu-icons:
+  farm-skills-main:
+    enabled: false
+    coal:
+      # Configure either an ItemsAdder ID or material with optional CustomModelData.
+      # itemsadder: "potatodesigns:skill_locked"
+      # material: "DIAMOND"
+      # custom-model-data: 1201
+    coal-block:
+      # itemsadder: "potatodesigns:skill_available"
+      # material: "DIAMOND_BLOCK"
+      # custom-model-data: 1202
+    redstone-block:
+      # itemsadder: "potatodesigns:skill_unlocked"
+      # material: "REDSTONE"
+      # custom-model-data: 1203
+    emerald-block:
+      # itemsadder: "potatodesigns:skill_maxed"
+      # material: "EMERALD_BLOCK"
+      # custom-model-data: 1204
+    emerald:
+      # itemsadder: "potatodesigns:plant_available"
+      # material: "EMERALD"
+      # custom-model-data: 1205
+  codex-plants:
+    enabled: false
+    plant-level-restriction:
+      # itemsadder: "potatodesigns:plant_locked"
+      # material: "BARRIER"
+      # custom-model-data: 1206

@@ -1,0 +1,8 @@
+# Global settings
+
+lang: en
+
+modules:
+  watering-cans: true
+  bush-replacements: true
+  menu-icons: true

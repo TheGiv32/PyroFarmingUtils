@@ -1,0 +1,9 @@
+name: PyroFarmingUtils
+version: '${version}'
+main: org.potatodesigns.pyrofarmingutils.PyroFarmingUtilsPlugin
+api-version: '26.3'
+softdepend: [WorldGuard, ItemsAdder, PyroFarming, PyroLib]
+permissions:
+  pyrofarmingutils.admin:
+    description: Allows use of PyroFarmingUtils administrative commands.
+    default: op

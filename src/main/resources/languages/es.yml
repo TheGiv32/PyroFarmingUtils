@@ -1,0 +1,70 @@
+messages:
+  interactions:
+    collect-water:
+      enabled: true
+      success:
+        enabled: true
+        actionbar: false
+        text: "<green>Regadera rellenada. Cargas: <white><charges></white><gray>/</gray><white><capacity></white></green>"
+      full-can:
+        enabled: true
+        actionbar: false
+        text: "<yellow>La regadera ya está llena.</yellow>"
+    water-station:
+      enabled: true
+      empty-can:
+        enabled: true
+        actionbar: false
+        text: "<yellow>La regadera está vacía.</yellow>"
+      full-station:
+        enabled: true
+        actionbar: false
+        text: "<yellow>Esta Growstation ya está llena.</yellow>"
+      success:
+        enabled: true
+        actionbar: false
+        text: "<green>Growstation regada. Agua: <white><water></white><gray>/</gray><white><capacity></white></green>"
+    single-item:
+      enabled: true
+      stacked-can:
+        enabled: true
+        actionbar: false
+        text: "<red>Las regaderas no se pueden apilar; sepáralas antes de usarlas.</red>"
+  command:
+    enabled: true
+    no-permission:
+      enabled: true
+      actionbar: false
+      text: "<red>No tienes permiso para usar comandos administrativos.</red>"
+    usage:
+      enabled: true
+      actionbar: false
+      text: "<yellow>Uso: /<label> give <player> <type> o /<label> reload</yellow>"
+    player-not-found:
+      enabled: true
+      actionbar: false
+      text: "<red>El jugador debe estar conectado.</red>"
+    invalid-type:
+      enabled: true
+      actionbar: false
+      text: "<red>Tipo de regadera desconocido: <type>.</red>"
+    give-success:
+      enabled: true
+      actionbar: false
+      text: "<green>Regadera '<type>' entregada a <target>.</green>"
+    watering-module-unavailable:
+      enabled: true
+      actionbar: false
+      text: "<red>El módulo de regaderas no está disponible. Consulta la consola.</red>"
+    reload-success:
+      enabled: true
+      actionbar: false
+      text: "<green>Configuración recargada correctamente.</green>"
+    reload-warnings:
+      enabled: true
+      actionbar: false
+      text: "<yellow>Configuración recargada con <count> advertencias.</yellow>"
+    reload-error:
+      enabled: true
+      actionbar: false
+      text: "<red>No se pudo recargar la configuración. Consulta la consola.</red>"

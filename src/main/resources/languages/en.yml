@@ -1,0 +1,70 @@
+messages:
+  interactions:
+    collect-water:
+      enabled: true
+      success:
+        enabled: true
+        actionbar: false
+        text: "<green>Watering can refilled. Charges: <white><charges></white><gray>/</gray><white><capacity></white></green>"
+      full-can:
+        enabled: true
+        actionbar: false
+        text: "<yellow>This watering can is already full.</yellow>"
+    water-station:
+      enabled: true
+      empty-can:
+        enabled: true
+        actionbar: false
+        text: "<yellow>This watering can is empty.</yellow>"
+      full-station:
+        enabled: true
+        actionbar: false
+        text: "<yellow>This Growstation is already full.</yellow>"
+      success:
+        enabled: true
+        actionbar: false
+        text: "<green>Growstation watered. Water: <white><water></white><gray>/</gray><white><capacity></white></green>"
+    single-item:
+      enabled: true
+      stacked-can:
+        enabled: true
+        actionbar: false
+        text: "<red>Watering cans cannot be stacked; separate them before use.</red>"
+  command:
+    enabled: true
+    no-permission:
+      enabled: true
+      actionbar: false
+      text: "<red>You do not have permission to use administrative commands.</red>"
+    usage:
+      enabled: true
+      actionbar: false
+      text: "<yellow>Usage: /<label> give <player> <type> or /<label> reload</yellow>"
+    player-not-found:
+      enabled: true
+      actionbar: false
+      text: "<red>The target player must be online.</red>"
+    invalid-type:
+      enabled: true
+      actionbar: false
+      text: "<red>Unknown watering can type: <type>.</red>"
+    give-success:
+      enabled: true
+      actionbar: false
+      text: "<green>Gave watering can '<type>' to <target>.</green>"
+    watering-module-unavailable:
+      enabled: true
+      actionbar: false
+      text: "<red>The watering-cans module is unavailable. Check the console for details.</red>"
+    reload-success:
+      enabled: true
+      actionbar: false
+      text: "<green>Configuration reloaded successfully.</green>"
+    reload-warnings:
+      enabled: true
+      actionbar: false
+      text: "<yellow>Configuration reloaded with <count> warnings.</yellow>"
+    reload-error:
+      enabled: true
+      actionbar: false
+      text: "<red>Configuration reload failed. Check the console for details.</red>"

@@ -1,0 +1,17 @@
+# Watering can definitions
+watering-cans:
+  types:
+    basic:
+      item: "potatodesigns:pyroregadera"
+      water:
+        capacity: 4
+        per-charge: 600
+      visual-variants:
+        empty: "potatodesigns:pyroregadera_empty"
+        partial: "potatodesigns:pyroregadera_partial"
+        full: "potatodesigns:pyroregadera_full"
+    simple:
+      item: "patatacraft:watering_can"
+      water:
+        capacity: 3
+        per-charge: 350

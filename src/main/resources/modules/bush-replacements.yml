@@ -1,0 +1,9 @@
+# Fruit replacement is disabled by default, matching the previous configuration.
+fruit-replacement:
+  enabled: false
+  # Map PyroFarming HarvestId values to the CustomModelData used on replacement PAPER items.
+  custom-model-data:
+    blackberry: 1201
+    blueberry: 1202
+    strawberry: 1203
+    phoenixberry: 1204
